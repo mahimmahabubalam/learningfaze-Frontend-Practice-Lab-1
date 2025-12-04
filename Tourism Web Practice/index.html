@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE-edge" />
+    <link rel="stylesheet" href="index.css" />
+    <title>Adventure Practice Website</title>
+  </head>
+  <body>
+    <nav class="navbar">
+      <h1 class="logo">ADVENTURE</h1>
+      <ul class="nav-links">
+        <li class="active"><a href="#">Home</a></li>
+        <li><a href="#">Tours</a></li>
+        <li><a href="#">Explore</a></li>
+        <li><a href="#">About</a></li>
+        <li class="ctn"><a href="#">Contact</a></li>
+      </ul>
+
+      <img src="img/menu-btn.png" alt="menu-btn" class="menu-btn" />
+    </nav>
+    <header>
+      <div class="header-content">
+        <h2>Adventure Awaits</h2>
+        <div class="line"></div>
+        <h1>Discover Your Next Journey</h1>
+        <a href="#" class="ctn">Start Exploring</a>
+      </div>
+    </header>
+    <section class="events">
+        <div class="title">
+            <h1>Upcoming Events</h1>
+            <div class="line"></div>
+        </div>
+        <div class="row">
+            <div class="col">
+            <img src="img/img1.png" alt="image 1">
+            <h4>Everest Base Camp Trek</h4>
+            <p>Experience the thrill of the Himalayas and witness breathtaking landscapes on a guided trek to Everest Base Camp.</p>
+            <a href="#" class="ctn">Book Now</a>
+        </div>
+        <div class="col">
+            <img src="img/img2.png" alt="image 1">
+            <h4>Waliking holidays</h4>
+            <p>Hike through majestic mountain trails, explore hidden valleys, and enjoy breathtaking panoramic views on this unforgettable adventure.</p>
+            <a href="#" class="ctn">Join the Adventure</a>
+        </div>
+        </div>
+        
+    </section>
+    <section class="explore">
+        <div class="explore-content">
+            <h1>
+            Explore Beyond Limits
+        </h1>
+        <div class="line"></div>
+        <p>From remote villages to bustling cities, our curated adventures let you experience the world like never before.</p>
+        <a href="#" class="ctn">Discover More</a>
+        </div>
+    </section>
+    <section class="tours">
+        <div class="row">
+            <div class="col content-col">
+                <h1>Featured Adventures</h1>
+                <div class="line"></div>
+                <P>We bring you the most thrilling mountain adventures and hidden highland destinations. From challenging treks through rugged trails to serene escapes in alpine valleys, experience the breathtaking beauty of the peaks. Hike along panoramic ridges, explore cascading waterfalls, and discover remote villages nestled in the mountains. Whether you seek adrenaline-pumping climbs or peaceful nature retreats, find your perfect adventure with us. Let every journey elevate your spirit and immerse you in the majesty of the mountains.</P>
+                <a href="#" class="ctn">Start Your Journey</a>
+            </div>
+            <div class="col image-col">
+                <div class="image-gallery">
+                    <img src="img/img8.jpg" alt="img">
+                    <img src="img/img4.png" alt="img">
+                    <img src="img/img5.png" alt="img">
+                    <img src="img/img6.png" alt="img">
+                     <img src="img/img7.jpg" alt="img">
+                    <img src="img/img3.png" alt="img">
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="footer">
+        <p>
+            Bagmahmud Alipara, Munshiganj Sadar, Munshiganj 1500, Dhaka Division, Bangladesh
+        </p>
+        <p>
+
+        </p>
+    </section>
+    <script>
+      const menuBtn = document.querySelector(".menu-btn");
+      const navlinks = document.querySelector(".nav-links");
+
+      menuBtn.addEventListener("click", () => {
+        navlinks.classList.toggle("mobile-menu");
+      });
+    </script>
+  </body>
+</html>
